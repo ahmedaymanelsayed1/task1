@@ -1,0 +1,164 @@
+:root {
+    --main-color: #009688;
+    --main-dark: #00796b;
+    --accent: #ffc107;
+    --bg-light: #f9f9f9;
+    --text-dark: #263238;
+    --text-muted: #607d8b;
+    font-family: 'Quicksand', system-ui, sans-serif;
+}
+
+body {
+    background: var(--bg-light);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05)
+}
+
+.navbar-brand span {
+    color: var(--main-dark)
+}
+
+.nav-link {
+    color: var(--text-dark) !important;
+    font-weight: 500
+}
+
+.nav-link:hover {
+    color: var(--main-color) !important
+}
+
+.btn-outline-danger {
+    border-color: var(--accent);
+    color: var(--accent)
+}
+
+.btn-outline-danger:hover {
+    background: var(--accent);
+    color: #fff
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0, 150, 136, 0.5), rgba(0, 150, 136, 0.5)), url('../ph/me.jpg') center/cover no-repeat;
+    background-size: 100% 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+    color: #fff;
+}
+
+.hero .quote {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 420px;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    backdrop-filter: blur(5px);
+}
+
+/* Section heading */
+.section-title {
+    color: var(--main-color);
+    text-align: center;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700
+}
+
+.section-sub {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    color: var(--text-muted)
+}
+
+/* Services */
+.services-band {
+    background: var(--main-dark);
+    padding: 3rem 1rem;
+    color: #fff;
+    margin-top: 2rem
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    color: var(--text-dark);
+    transition: transform .3s
+}
+
+.service-card:hover {
+    transform: translateY(-5px)
+}
+
+.service-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+.service-title {
+    font-weight: 600;
+    color: var(--main-dark);
+    margin-top: .6rem
+}
+
+.service-text {
+    font-size: .9rem;
+    color: var(--text-muted)
+}
+
+/* Doctors */
+.doctors {
+    padding: 1.25rem 0;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap
+}
+
+.doc {
+    display: flex;
+    gap: .6rem;
+    align-items: center;
+    background: #fff;
+    padding: .5rem .8rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05)
+}
+
+.doc img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover
+}
+
+/* Footer */
+.footer-shape {
+    background: var(--main-color);
+    color: #fff;
+    border-top-left-radius: 70px;
+    border-top-right-radius: 70px;
+    padding: 3rem 1rem;
+    margin-top: 2.5rem
+}
+
+.footer-shape a {
+    color: #fff;
+    text-decoration: none
+}
